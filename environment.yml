@@ -1,0 +1,30 @@
+name: phmap
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.12
+  - numpy=1.26.4
+  - pandas
+  - scipy
+  - scikit-learn=1.7.2
+  - matplotlib
+  - seaborn
+  - jupyter
+  - lightgbm
+  - xgboost
+  - catboost
+  - optuna
+  - wandb
+  - pycatch22
+  - pip
+  - pip:
+    - --index-url https://download.pytorch.org/whl/cu128
+    - --extra-index-url https://pypi.org/simple
+    - torch
+    - torchvision
+    - torchaudio
+    - lifelines
+    - tsfresh
+    - tsfel
